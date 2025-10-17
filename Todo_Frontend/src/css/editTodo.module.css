@@ -1,0 +1,73 @@
+.todo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.todo-form label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.todo-form input {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;  
+}
+
+.todo-form select{
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.todo-form option{
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.save-btn {
+  margin-top: 16px;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.save-btn:hover {
+  background: #1e40af;
+}
+
+
+.delete-btn {
+  margin: 16px 0 0 12px;
+  padding: 12px;
+  background: #eb2525;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background: #c00606;
+}
+
+.btn-group{
+  display: flex;
+  justify-content: space-between;
+}

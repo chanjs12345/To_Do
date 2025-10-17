@@ -1,0 +1,82 @@
+.calendar-container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+/* Completed vs Incomplete events */
+.completed {
+  background-color: #16a34a !important; /* green */
+  color: #fff !important;
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+
+.incomplete {
+  background-color: #dc2626 !important; /* red */
+  color: #fff !important;
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+
+.completed:hover,
+.incomplete:hover {
+  filter: brightness(1.1);
+  transform: scale(1.02);
+  transition: all 0.2s ease;
+}
+
+/* Calendar toolbar */
+.rbc-toolbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.rbc-btn-group button {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin: 0 2px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.rbc-btn-group button:hover {
+  background: #e2e8f0;
+  transform: scale(1.05);
+}
+
+.rbc-btn-group button.rbc-active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+/* Calendar grid */
+.rbc-month-view,
+.rbc-time-view,
+.rbc-agenda-view {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.rbc-header {
+  background: #f9fafb;
+  padding: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.rbc-today {
+  background-color: #dbeafe !important; /* light blue for today */
+}

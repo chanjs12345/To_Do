@@ -1,0 +1,101 @@
+.table-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #f8fafc;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  color: #333;
+}
+
+.thead {
+  background-color: #DA291C;
+  color: #fff;
+  text-align: left;
+}
+/* 
+input::placeholder,
+textarea::placeholder {
+  color: #e40707;
+  font-style: italic;
+} */
+
+.th {
+  padding: 12px 16px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.tbody {
+  background: #FFC72C;
+}
+
+.tr {
+  border-bottom: 1px solid #000000;
+  transition: background 0.2s;
+}
+
+/* .tr:hover {
+  background-color: #f3f4f6;
+} */
+
+.td {
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: middle;
+  color: #444;
+}
+
+
+.icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 6px 12px 6px 6px;
+  background-color: #FFC72C;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #645de7;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+
+.icon-btn svg {
+  font-size: 16px;
+}
+
+
+.icon-btn:hover {
+  color: #1f1774;
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table-container {
+    padding: 1rem;
+  }
+
+  .table {
+    font-size: 0.85rem;
+  }
+
+  .th,
+  .td {
+    padding: 10px 12px;
+  }
+}
